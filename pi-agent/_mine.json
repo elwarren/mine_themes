@@ -1,0 +1,67 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "_mine",
+  "vars": {
+    "primary": "#fbc802",
+    "secondary": "#2c3b4d"
+  },
+  "colors": {
+    "accent": "primary",
+    "border": "primary",
+    "borderAccent": "#df485c",
+    "borderMuted": "secondary",
+    "success": "#36a252",     
+    "error": "#b8362b",      
+    "warning": "primary",   
+    "muted": "secondary",
+    "dim": "#be9568",      
+    "text": "#cacaca",    
+    "thinkingText": "secondary",
+    
+    "selectedBg": "#8d44ac",  
+    "userMessageBg": "#000000",
+    "userMessageText": "#cacaca",  
+    "customMessageBg": "#2e3b51", 
+    "customMessageText": "#be9568", 
+    "customMessageLabel": "primary",
+    "toolPendingBg": "#4c92db",    
+    "toolSuccessBg": "#36a252",   
+    "toolErrorBg": "#b8362b",    
+    "toolTitle": "primary",
+    "toolOutput": "#cacaca",
+    
+    "mdHeading": "primary",
+    "mdLink": "#3e7de9",        
+    "mdLinkUrl": "secondary",
+    "mdCode": "#3fbcdc",       
+    "mdCodeBlock": "#2e3b51", 
+    "mdCodeBlockBorder": "secondary",
+    "mdQuote": "secondary",
+    "mdQuoteBorder": "secondary",
+    "mdHr": "secondary",
+    "mdListBullet": "#b8362b",
+    
+    "toolDiffAdded": "#36a252",              
+    "toolDiffRemoved": "#b8362b",           
+    "toolDiffContext": "secondary",
+
+    "syntaxComment": "secondary",
+    "syntaxKeyword": "#8c357b",            
+    "syntaxFunction": "#4c92db",          
+    "syntaxVariable": "primary",
+    "syntaxString": "#3fbcdc",           
+    "syntaxNumber": "#df485c",          
+    "syntaxType": "#3e7de9",           
+    "syntaxOperator": "primary",
+    "syntaxPunctuation": "secondary",
+    
+    "thinkingOff": "secondary",
+    "thinkingMinimal": "primary",
+    "thinkingLow": "#3fbcdc",
+    "thinkingMedium": "primary",
+    "thinkingHigh": "#df485c",
+    "thinkingXhigh": "#b8362b",
+    
+    "bashMode": "primary"
+  }
+}
